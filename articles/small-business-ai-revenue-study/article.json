@@ -3,9 +3,9 @@
   "description": "A new JPMorganChase Institute study links regular AI use to small business revenue growth, but older firms saw no lift. What it means for you.",
   "category": "AI News",
   "date": "2026-12-06",
-  "image_query": "small business owner",
+  "image_query": "team meeting",
   "image_fallback": "cover-fallback.png",
-  "image_alt": "Small business owner working on a laptop",
+  "image_alt": "Small business team meeting around a table",
   "sources": [
     {
       "title": "Scaling Up: Estimating Small Business Financials After AI Use – JPMorganChase Institute",
@@ -33,7 +33,7 @@
   "keyword_data": "Ubersuggest US: volume 3,600, SEO difficulty 25",
   "image_queries": [
     "office laptop",
-    "team meeting",
-    "shop owner"
+    "shop owner",
+    "small business owner"
   ]
 }
