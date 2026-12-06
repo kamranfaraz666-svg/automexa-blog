@@ -110,7 +110,8 @@ Pick a slug: lowercase words joined with hyphens, 3–8 words, no dates. Example
   "date": "YYYY-MM-DD",
   "keyword": "primary keyword",
   "keyword_data": "Ubersuggest US: volume 1,300, SEO difficulty 28 (or: not checked)",
-  "image_query": "2-5 word stock photo search, e.g. small business owner laptop",
+  "image_query": "2-3 word photo search, e.g. team meeting",
+  "image_queries": ["restaurant kitchen", "office laptop", "customer service"],
   "image_fallback": "cover-fallback.png",
   "image_alt": "Describe the image in one sentence",
   "sources": [{"title": "Source headline – Publisher", "url": "https://…"}],
@@ -119,8 +120,11 @@ Pick a slug: lowercase words joined with hyphens, 3–8 words, no dates. Example
 ```
    - `body_html` may only use: `p h2 h3 ul ol li strong em a blockquote table thead tbody tr th td code br`.
      Don't include the title (the page adds it), images or scripts.
-   - `image_query`: real-photo keywords for Pexels. People at work, offices, storefronts, devices and abstract tech
-     all work well. Never name real people, brands or logos.
+   - `image_query` + `image_queries`: the website finds a free real photo for these on Openverse (CC0 or Creative
+     Commons, credited automatically). Use 2–3 SIMPLE, concrete, visual words. Good: "team meeting", "restaurant
+     kitchen", "laptop office", "phone call", "warehouse", "doctor office", "real estate house". Bad: abstract or long
+     phrases like "AI revenue growth small business study". Give a main query plus 2–3 different fallbacks that still fit
+     the topic or the industry. Never name real people, brands or logos.
    - `date` = today's date (US Eastern).
 2. `articles/<slug>/cover-fallback.png`: always create it, even though the website prefers a Pexels photo:
    `python3 tools/make_cover.py --slug <slug> --title "<title>" --category "<category>" --out articles/<slug>/cover-fallback.png`

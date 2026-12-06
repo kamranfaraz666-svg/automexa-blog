@@ -51,6 +51,10 @@ def main(path):
         problems.append(f'category must be one of {sorted(CATEGORIES)}')
     if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', a.get('date', '')):
         problems.append('date must be YYYY-MM-DD')
+    if not a.get('image_query') or len(a.get('image_query', '').split()) > 4:
+        problems.append('image_query must be 1-4 simple visual words (e.g. "team meeting")')
+    if len(a.get('image_queries') or []) < 2:
+        problems.append('give 2-3 fallback photo searches in image_queries')
     if not a.get('image_alt'):
         problems.append('image_alt missing')
     fb = p.parent / a.get('image_fallback', 'cover-fallback.png')
