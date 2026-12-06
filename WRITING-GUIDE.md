@@ -49,10 +49,45 @@ regulation, survey or report from the last 7–10 days. Find it with web search.
 7. Never promise results ("guaranteed", "double your leads"). Never quote AUTOMEXA prices.
 8. Neutral on politics. When covering regulation, describe what it does and who it affects, without opinion.
 
+## Keyword (SEO) — do this before writing
+1. List 2–4 keyword ideas that a US business owner would type into Google for this topic, for example
+   "ai tools for small business", "ai receptionist for dental office".
+2. Check at most **2** of them with Ubersuggest: load `mcp__Ubersuggest__keyword_overview` with ToolSearch and call it
+   with locId 2840 (United States) and language "en". The free plan allows only 3 reports a day, and other tasks use
+   some, so never check more than 2. If the limit is reached or a call fails, choose by search intent and set
+   `keyword_data` to "not checked".
+3. Choose one **primary keyword**: real search volume and low-to-medium SEO difficulty, and a true match for the article.
+   Never invent volumes.
+4. Use it naturally:
+   - in the title, ideally near the start
+   - in the first 100 words
+   - in at least one `<h2>`
+   - in the description
+   - in the slug
+
+   Use 2–3 close variations elsewhere. Never stuff it.
+
+## SEO, AEO and GEO structure (required in every article)
+- **Key takeaways first:** `body_html` must START with `<h2>Key takeaways</h2><ul>` and 3 short bullets that answer
+  the main question directly. AI assistants and Google quote these.
+- **Direct answers:** right after the takeaways, a 2–3 sentence intro. Phrase H2s as the questions readers ask where
+  natural ("What changed this week?", "How much time can a chatbot save?"), and answer in the first sentence under each.
+- **Quotable facts (GEO):** state key facts as clear, self-contained sentences that name who, what and when
+  (for example "The JPMorganChase Institute report, released December 3, 2026, found…"). Link the source in that sentence.
+- **Outbound links:** at least 3 inline links to the original sources (reports, official announcements, reputable
+  news), plus the `sources` list.
+- **Internal links:**
+  - 2–3 links to relevant goautomexa.com pages (/services, /ai-chatbot, /ai-receptionist, /ai-dashboard, /industries, /contact)
+  - plus 1–2 links to earlier related articles (`/blog/<slug>` from index.json) whenever any exist. Use descriptive
+    anchor text, never "click here".
+- **FAQ at the end:** finish with `<h2>Frequently asked questions</h2>` and 3–4 pairs of `<h3>Question?</h3><p>Answer
+  in 40–60 words.</p>`. The website turns these into FAQ data for Google automatically. Answers must be fully supported
+  by the article and its sources. The closing consultation line goes just before the FAQ.
+
 ## Writing style
 - American English, plain and confident. Short paragraphs (2–4 sentences). No fluff, no hype words
   ("revolutionary", "game-changer", "in today's fast-paced world").
-- Length: 900–1,400 words.
+- Length: 1,000–1,500 words, including the takeaways and FAQ.
 - Structure:
   - a 2–3 sentence intro that says what happened and why the reader should care
   - 3–6 `<h2>` sections (use `<h3>` only inside them)
@@ -73,6 +108,8 @@ Pick a slug: lowercase words joined with hyphens, 3–8 words, no dates. Example
   "description": "…",
   "category": "AI News",
   "date": "YYYY-MM-DD",
+  "keyword": "primary keyword",
+  "keyword_data": "Ubersuggest US: volume 1,300, SEO difficulty 28 (or: not checked)",
   "image_query": "2-5 word stock photo search, e.g. small business owner laptop",
   "image_fallback": "cover-fallback.png",
   "image_alt": "Describe the image in one sentence",

@@ -68,14 +68,39 @@ def main(path):
     if tp.bad:
         problems.append(f'tags not allowed in body_html: {sorted(tp.bad)}')
     words = len(' '.join(tp.text).split())
-    if not (800 <= words <= 1700):
-        problems.append(f'body is {words} words (want 900-1,400)')
+    if not (900 <= words <= 1800):
+        problems.append(f'body is {words} words (want 1,000-1,500)')
+    if not re.match(r'\s*<h2>\s*Key takeaways\s*</h2>\s*<ul>', body, re.I):
+        problems.append('body_html must start with <h2>Key takeaways</h2><ul> and 3 bullets')
+    m = re.search(r'<h2>\s*Frequently asked questions\s*</h2>(.*)$', body, re.I | re.S)
+    if not m:
+        problems.append('end with <h2>Frequently asked questions</h2> and 3-4 <h3>question</h3><p>answer</p> pairs')
+    else:
+        pairs = re.findall(r'<h3>(.*?)</h3>\s*<p>(.*?)</p>', m.group(1), re.S)
+        if not (3 <= len(pairs) <= 5):
+            problems.append(f'FAQ has {len(pairs)} question/answer pairs (want 3-4)')
+        if '<h2' in m.group(1):
+            problems.append('the FAQ must be the last section')
+    kw = (a.get('keyword') or '').strip().lower()
+    if not kw:
+        problems.append('keyword missing')
+    else:
+        first100 = ' '.join(' '.join(tp.text).split()[:130]).lower()
+        if kw not in t.lower() and not all(w in t.lower() for w in kw.split()):
+            problems.append(f'primary keyword "{kw}" should appear in the title')
+        if kw not in first100 and not all(w in first100 for w in kw.split()):
+            problems.append(f'primary keyword "{kw}" should appear in the first 100 words')
+    if not a.get('keyword_data'):
+        problems.append('keyword_data missing (Ubersuggest numbers or "not checked")')
+    outbound = [l for l in tp.links if l.startswith('https://') and 'goautomexa.com' not in l]
+    if len(outbound) < 3:
+        problems.append(f'only {len(outbound)} inline links to sources (want at least 3)')
     if tp.h2 < 3:
         problems.append(f'only {tp.h2} <h2> sections (want 3-6)')
     internal = [l for l in tp.links if l.startswith('/')]
     if len(internal) < 2:
         problems.append('add 2-3 internal links (e.g. /ai-chatbot, /services, /contact)')
-    for l in tp.links:
+    for l in sorted(set(tp.links)):
         if not (l.startswith('https://') or re.fullmatch(r'/[a-z0-9/_-]*', l)):
             problems.append(f'bad link: {l}')
     low = (t + ' ' + d + ' ' + ' '.join(tp.text)).lower()
@@ -85,6 +110,9 @@ def main(path):
     idx = json.loads((p.parent.parent.parent / 'index.json').read_text())
     if not any(e.get('slug') == slug for e in idx.get('articles', [])):
         problems.append('slug not listed in index.json')
+    others = [e['slug'] for e in idx.get('articles', []) if e.get('slug') != slug and not e.get('unpublish')]
+    if others and not any(l.startswith('/blog/') and l[6:].strip('/') in others for l in internal):
+        problems.append('link to at least one earlier related article (/blog/<slug> from index.json)')
     if problems:
         print('PROBLEMS:\n- ' + '\n- '.join(problems))
         return 1
