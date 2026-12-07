@@ -1,6 +1,12 @@
 {
   "articles": [
     {
+      "slug": "ai-agents-small-business-aws-reinvent",
+      "rev": 1,
+      "date": "2026-12-07",
+      "title": "AI Agents for Small Business: Lessons From AWS re:Invent 2026"
+    },
+    {
       "slug": "small-business-ai-revenue-study",
       "rev": 4,
       "date": "2026-12-06",
