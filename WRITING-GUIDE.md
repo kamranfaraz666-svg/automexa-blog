@@ -32,6 +32,22 @@ Whatever you commit here becomes public on a real business website, so accuracy 
 Every article, including the how-to and industry pieces, must connect to **something current**: a news item, launch,
 regulation, survey or report from the last 7–10 days. Find it with web search.
 
+## Priority articles (check before choosing a topic)
+If an article below is **not yet in `index.json`**, write it on its listed day instead of the normal rotation topic.
+Use the exact slug given. Everything else in this guide still applies (research, current hook, keyword check, structure).
+
+| Slug | Title idea | Day | Category | Primary keyword |
+|---|---|---|---|---|
+| `how-to-choose-your-first-ai-automation` | How to Choose Your First AI Automation (a simple method for small businesses) | Next Tuesday it's missing | How-To | ai automation for small business |
+
+Notes for `how-to-choose-your-first-ai-automation`:
+- This is the featured guide on the Insights page; the site links to it automatically once it's published.
+- The method: list the tasks repeated every week, estimate the time each takes, score them by time saved, how
+  rule-based they are, and risk if they go wrong, then pick the one workflow worth automating first.
+  Include a worked example with an invented, clearly hypothetical business (say so in the text).
+- Still tie it to something current (a recent survey, report or launch about small businesses and AI) with sources.
+- Link to /services, /ai-chatbot or /ai-receptionist where relevant, and to at least one existing `/blog/` article.
+
 ## Research rules (non-negotiable)
 1. Search the web for the latest news (past 7 days, US-focused). Prefer original or high-quality sources:
    - company blogs and press releases
