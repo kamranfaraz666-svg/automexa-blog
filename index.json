@@ -1,6 +1,12 @@
 {
   "articles": [
     {
+      "slug": "how-to-choose-your-first-ai-automation",
+      "rev": 1,
+      "date": "2026-12-08",
+      "title": "AI Automation for Small Business: Choose Your First Workflow"
+    },
+    {
       "slug": "ai-agents-small-business-aws-reinvent",
       "rev": 1,
       "date": "2026-12-07",
