@@ -5,14 +5,13 @@
   "date": "2026-12-08",
   "keyword": "ai automation for small business",
   "keyword_data": "Ubersuggest US: volume 260, SEO difficulty 38, CPC $16.88 (checked 2026-12-08)",
-  "image_query": "office planning",
+  "image_query": "businesswoman smiling",
   "image_queries": [
-    "notebook checklist",
-    "small business owner",
-    "laptop office"
+    "team meeting office",
+    "mountain sunrise"
   ],
   "image_fallback": "cover-fallback.png",
-  "image_alt": "A small business owner planning tasks on a notepad beside a laptop",
+  "image_alt": "A smiling small business owner planning the week ahead",
   "sources": [
     {
       "title": "Scaling up: Estimating small business financials after AI use – JPMorganChase Institute",

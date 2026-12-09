@@ -2,25 +2,25 @@
   "articles": [
     {
       "slug": "ai-for-real-estate-agents-chatgpt",
-      "rev": 1,
+      "rev": 2,
       "date": "2026-12-09",
       "title": "AI for Real Estate Agents: What ChatGPT's New Tools Mean"
     },
     {
       "slug": "how-to-choose-your-first-ai-automation",
-      "rev": 1,
+      "rev": 2,
       "date": "2026-12-08",
       "title": "AI Automation for Small Business: Choose Your First Workflow"
     },
     {
       "slug": "ai-agents-small-business-aws-reinvent",
-      "rev": 1,
+      "rev": 2,
       "date": "2026-12-07",
       "title": "AI Agents for Small Business: Lessons From AWS re:Invent 2026"
     },
     {
       "slug": "small-business-ai-revenue-study",
-      "rev": 4,
+      "rev": 5,
       "date": "2026-12-06",
       "title": "AI for Small Business Linked to Revenue Growth: New Study"
     }

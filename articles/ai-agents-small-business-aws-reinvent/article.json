@@ -5,14 +5,13 @@
   "date": "2026-12-07",
   "keyword": "ai agents for small business",
   "keyword_data": "Ubersuggest US: volume 320, SEO difficulty 34, CPC $19.72 (checked 2026-12-07)",
-  "image_query": "customer service",
+  "image_query": "team meeting office",
   "image_queries": [
-    "laptop office",
-    "phone call",
-    "team meeting"
+    "modern office building",
+    "city skyline"
   ],
   "image_fallback": "cover-fallback.png",
-  "image_alt": "A small business team member working at a laptop while handling customer requests",
+  "image_alt": "A small business team meeting in a bright office",
   "sources": [
     {
       "title": "AWS Greenlight lets organizations trust AI agents with their most complex work – About Amazon",

@@ -5,14 +5,13 @@
   "date": "2026-12-09",
   "keyword": "ai for real estate agents",
   "keyword_data": "Ubersuggest US: volume 720, SEO difficulty 49, CPC $15.08 (checked 2026-12-09). Also checked \"chatgpt for real estate\": volume 260, SEO difficulty 38",
-  "image_query": "real estate house",
+  "image_query": "real estate agent",
   "image_queries": [
-    "house keys",
-    "home for sale",
-    "real estate agent"
+    "suburban house",
+    "city skyline"
   ],
   "image_fallback": "cover-fallback.png",
-  "image_alt": "A house for sale with a real estate sign in the front yard",
+  "image_alt": "A real estate agent at work",
   "sources": [
     {
       "title": "ChatGPT for real estate – OpenAI",

@@ -137,12 +137,17 @@ Pick a slug: lowercase words joined with hyphens, 3–8 words, no dates. Example
    - `body_html` may only use: `p h2 h3 ul ol li strong em a blockquote table thead tbody tr th td code br`.
      Don't include the title (the page adds it), images or scripts.
    - `image_query` + `image_queries`: the website finds a free real photo for these on Openverse (CC0 or Creative
-     Commons, credited automatically). Use 2–3 SIMPLE, concrete, visual words. Good: "team meeting", "restaurant
-     kitchen", "laptop office", "phone call", "warehouse", "doctor office", "real estate house". Bad: abstract or long
-     phrases like "AI revenue growth small business study". Give a main query plus 2–3 different fallbacks that still fit
-     the topic or the industry. Never name real people, brands or logos.
+     Commons, credited automatically). **Kamran's photo rule (9 Dec 2026): every cover must be an eye-catching, good
+     quality photo of people, buildings or nature.** No screens, charts, objects on desks, icons or abstract shapes.
+     - Main query: people at work that fit the topic, e.g. "businesswoman smiling", "chef kitchen", "doctor patient",
+       "real estate agent", "team meeting office", "barista coffee shop".
+     - Fallbacks: one buildings query and one nature query that are known to give striking photos, e.g.
+       "city skyline", "modern office building", "skyscraper", "suburban house", "mountain sunrise", "forest sunlight",
+       "ocean sunset".
+     - Use 2-3 simple, common, photogenic words. Popular subjects return sharper, better-composed photos than rare ones.
+       Bad: abstract or long phrases like "AI revenue growth small business study". Never name real people, brands or logos.
    - `date` = today's date (US Eastern).
-2. `articles/<slug>/cover-fallback.png`: always create it, even though the website prefers a Pexels photo:
+2. `articles/<slug>/cover-fallback.png`: always create it, even though the website prefers an Openverse photo:
    `python3 tools/make_cover.py --slug <slug> --title "<title>" --category "<category>" --out articles/<slug>/cover-fallback.png`
    (needs `pip install pillow --break-system-packages` if Pillow is missing.) Open the PNG to check that it looks right.
 3. Add the article to the **top** of `index.json` → `articles`: `{"slug": "<slug>", "rev": 1, "date": "YYYY-MM-DD", "title": "<title>"}`.
