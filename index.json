@@ -1,6 +1,12 @@
 {
   "articles": [
     {
+      "slug": "gemini-for-business-ai-agent",
+      "rev": 1,
+      "date": "2026-12-10",
+      "title": "Gemini for Business: Should Small Teams Use Google's AI Agent?"
+    },
+    {
       "slug": "ai-for-real-estate-agents-chatgpt",
       "rev": 2,
       "date": "2026-12-09",
