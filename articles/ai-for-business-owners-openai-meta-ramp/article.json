@@ -5,11 +5,10 @@
   "date": "2026-12-18",
   "keyword": "ai for business owners",
   "keyword_data": "Ubersuggest US: volume 40, SEO difficulty 26, CPC $70.65 (checked 2026-12-18). Also checked \"chatgpt for business\": volume 6,600, SEO difficulty 76 (too hard as primary; used as a secondary term)",
-  "image_query": "business owner laptop",
+  "image_query": "businessman laptop",
   "image_queries": [
-    "team meeting office",
-    "city skyline",
-    "coffee shop owner"
+    "businesswoman",
+    "office worker"
   ],
   "image_fallback": "cover-fallback.png",
   "image_alt": "A small business owner working on a laptop",

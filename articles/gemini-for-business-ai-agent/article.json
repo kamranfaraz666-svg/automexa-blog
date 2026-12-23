@@ -5,11 +5,10 @@
   "date": "2026-12-10",
   "keyword": "gemini for business",
   "keyword_data": "Ubersuggest US: volume 590, SEO difficulty 48, CPC $15.52 (checked 2026-12-10). Also checked \"ai agents for small business\": volume 320, SEO difficulty 34",
-  "image_query": "coworkers laptop",
+  "image_query": "business meeting",
   "image_queries": [
-    "team meeting office",
-    "modern office building",
-    "city skyline"
+    "office worker",
+    "businessman laptop"
   ],
   "image_fallback": "cover-fallback.png",
   "image_alt": "Coworkers working together on a laptop in an office",
